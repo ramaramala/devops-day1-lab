@@ -18,3 +18,4 @@ jobs:
           echo This is a multi-line script.
           echo You can add as many lines as you want.
           echo Each line will be executed in order.
+          echo workflow initiated
