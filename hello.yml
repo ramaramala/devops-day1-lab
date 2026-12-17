@@ -13,3 +13,4 @@ jobs:
           echo Add other actions to build,
           echo test, and deploy your project.
           echo This workflow runs on every push to the repository.
+          echo You can customize it to fit your needs.
