@@ -14,8 +14,4 @@ jobs:
           echo test, and deploy your project.
           echo This workflow runs on every push to the repository.
           echo You can customize it to fit your needs.
-        run: | 
-          echo This is a multi-line script.
-          echo You can add as many lines as you want.
-          echo Each line will be executed in order.
-          echo workflow initiated
+       
